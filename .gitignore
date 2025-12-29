@@ -1,0 +1,51 @@
+# Binaries
+izingasoftware-web
+izingasoftware-web-linux
+izingasoftware-web-mac-intel
+izingasoftware-web-mac-silicon
+server
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+dist/
+/build/
+
+# Test binary
+*.test
+
+# Output of go coverage
+*.out
+
+# Go workspace file
+go.work
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Temp files
+tmp/
+*.tmp
+*.log
+
+# Node.js
+node_modules/
+
+# Generated templ files (optional, can be committed for CI)
+*_templ.go
+
+# Build artifacts
+*.tar.gz

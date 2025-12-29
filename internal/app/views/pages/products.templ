@@ -1,0 +1,191 @@
+package pages
+
+import "izingasoftware-web/internal/app/views/layouts"
+
+templ Products() {
+	@layouts.Base(layouts.PageMeta{
+		Title:       "Our Products",
+		Description: "Compare Izinga Software's mobile testing solutions - DeviceLab for distributed testing and RobusTest for enterprise on-premise labs.",
+		Keywords:    "mobile testing products, DeviceLab, RobusTest, device lab comparison",
+		PageType:    "product",
+		Canonical:   "https://izingasoftware.com/products",
+	}) {
+		<!-- Hero Section -->
+		<section class="section-dark">
+			<div class="container-custom text-center">
+				<h1 class="text-4xl md:text-5xl font-bold mb-6">
+					Choose Your <span class="gradient-text">Testing Solution</span>
+				</h1>
+				<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+					Two powerful products designed for different needs.
+					Find the perfect fit for your team and organization.
+				</p>
+			</div>
+		</section>
+		<!-- Comparison Section -->
+		<section class="section">
+			<div class="container-custom">
+				<div class="overflow-x-auto">
+					<table class="w-full min-w-[800px]">
+						<thead>
+							<tr class="border-b-2 border-gray-200">
+								<th class="py-6 px-4 text-left text-gray-600 font-medium w-1/4">Feature</th>
+								<th class="py-6 px-4 text-center w-[37.5%]">
+									<div class="inline-block">
+										<div class="text-2xl font-bold text-gray-900 mb-1">DeviceLab</div>
+										<div class="text-primary-600 font-medium">Distributed Testing</div>
+									</div>
+								</th>
+								<th class="py-6 px-4 text-center w-[37.5%]">
+									<div class="inline-block">
+										<div class="text-2xl font-bold text-gray-900 mb-1">RobusTest</div>
+										<div class="text-primary-600 font-medium">Enterprise On-Premise</div>
+									</div>
+								</th>
+							</tr>
+						</thead>
+						<tbody class="divide-y divide-gray-100">
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">Deployment Model</td>
+								<td class="py-4 px-4 text-center text-gray-600">Distributed / Cloud-Hybrid</td>
+								<td class="py-4 px-4 text-center text-gray-600">100% On-Premise</td>
+							</tr>
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">Setup Time</td>
+								<td class="py-4 px-4 text-center text-gray-600">Minutes (single command)</td>
+								<td class="py-4 px-4 text-center text-gray-600">Days (full installation)</td>
+							</tr>
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">Hardware</td>
+								<td class="py-4 px-4 text-center text-gray-600">Use your own devices</td>
+								<td class="py-4 px-4 text-center text-gray-600">Hardware included</td>
+							</tr>
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">Best For</td>
+								<td class="py-4 px-4 text-center text-gray-600">Startups, Distributed Teams</td>
+								<td class="py-4 px-4 text-center text-gray-600">Enterprises, Regulated Industries</td>
+							</tr>
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">CI/CD Integration</td>
+								<td class="py-4 px-4 text-center">
+									<svg class="w-6 h-6 text-green-500 mx-auto" fill="currentColor" viewBox="0 0 20 20">
+										<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+									</svg>
+								</td>
+								<td class="py-4 px-4 text-center">
+									<svg class="w-6 h-6 text-green-500 mx-auto" fill="currentColor" viewBox="0 0 20 20">
+										<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+									</svg>
+								</td>
+							</tr>
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">Performance Monitoring</td>
+								<td class="py-4 px-4 text-center text-gray-600">Basic</td>
+								<td class="py-4 px-4 text-center text-gray-600">Advanced (CPU, Memory, Network)</td>
+							</tr>
+							<tr class="hover:bg-gray-50">
+								<td class="py-4 px-4 font-medium text-gray-900">Pricing Model</td>
+								<td class="py-4 px-4 text-center text-gray-600">$99/device/month</td>
+								<td class="py-4 px-4 text-center text-gray-600">Enterprise licensing</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</section>
+		<!-- Decision Helper -->
+		<section class="section-light">
+			<div class="container-custom">
+				<h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Which Product is Right for You?</h2>
+				<div class="grid md:grid-cols-2 gap-8">
+					<!-- DeviceLab Recommendation -->
+					<div class="card">
+						<h3 class="text-xl font-bold text-gray-900 mb-4">Choose DeviceLab if you...</h3>
+						<ul class="space-y-3">
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Already have devices and want to leverage them</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Have a distributed or remote team</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Want to get started quickly without infrastructure setup</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Need flexible, pay-as-you-grow pricing</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Prefer a peer-to-peer architecture</span>
+							</li>
+						</ul>
+						<a href="/products/devicelab" class="btn-primary w-full mt-6 text-center">Explore DeviceLab</a>
+					</div>
+					<!-- RobusTest Recommendation -->
+					<div class="card">
+						<h3 class="text-xl font-bold text-gray-900 mb-4">Choose RobusTest if you...</h3>
+						<ul class="space-y-3">
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Need 100% on-premise deployment</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Have strict security or compliance requirements</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Want hardware included in the solution</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Need Smart TV testing (Roku, Apple TV, Fire TV)</span>
+							</li>
+							<li class="flex items-start">
+								<svg class="w-5 h-5 text-primary-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+									<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+								</svg>
+								<span class="text-gray-700">Want unlimited test minutes without usage billing</span>
+							</li>
+						</ul>
+						<a href="/products/robustest" class="btn-primary w-full mt-6 text-center">Explore RobusTest</a>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- CTA Section -->
+		<section class="section bg-primary-600 text-white">
+			<div class="container-custom text-center">
+				<h2 class="text-3xl md:text-4xl font-bold mb-4">Need Help Deciding?</h2>
+				<p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+					Our team can help you choose the right solution based on your specific needs and requirements.
+				</p>
+				<a href="/contact" class="btn bg-white text-primary-600 hover:bg-gray-100 focus:ring-white text-lg">
+					Talk to an Expert
+				</a>
+			</div>
+		</section>
+	}
+}

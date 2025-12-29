@@ -1,0 +1,66 @@
+package components
+
+templ Header() {
+	<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+		<nav class="container-custom" aria-label="Main navigation">
+			<div class="flex items-center justify-between h-16">
+				<!-- Logo -->
+				<a href="/" class="flex items-center space-x-2" aria-label="Izinga Software Home">
+					<img src="/assets/images/logo.svg" alt="Izinga Software" class="h-8 w-auto"/>
+					<span class="text-xl font-bold text-gray-900">izinga software</span>
+				</a>
+				<!-- Desktop Navigation -->
+				<div class="hidden md:flex items-center space-x-8">
+					<a href="/" class="nav-link">Home</a>
+					<div class="relative group">
+						<button class="nav-link flex items-center" aria-expanded="false" aria-haspopup="true">
+							Products
+							<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+							</svg>
+						</button>
+						<div class="absolute left-0 mt-2 w-56 bg-white rounded-lg shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+							<div class="py-2">
+								<a href="/products" class="block px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600">All Products</a>
+								<a href="/products/devicelab" class="block px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600">DeviceLab</a>
+								<a href="/products/robustest" class="block px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600">RobusTest</a>
+							</div>
+						</div>
+					</div>
+					<a href="/about" class="nav-link">About</a>
+					<a href="/contact" class="nav-link">Contact</a>
+				</div>
+				<!-- CTA Button -->
+				<div class="hidden md:block">
+					<a href="/contact" class="btn-primary">Get Started</a>
+				</div>
+				<!-- Mobile Menu Button -->
+				<button
+					type="button"
+					class="md:hidden p-2 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-100"
+					aria-label="Toggle menu"
+					aria-expanded="false"
+					onclick="toggleMobileMenu()"
+				>
+					<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+					</svg>
+				</button>
+			</div>
+			<!-- Mobile Menu -->
+			<div id="mobile-menu" class="hidden md:hidden pb-4">
+				<div class="flex flex-col space-y-2 pt-4 border-t border-gray-100">
+					<a href="/" class="px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-lg">Home</a>
+					<a href="/products" class="px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-lg">All Products</a>
+					<a href="/products/devicelab" class="px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-lg pl-8">DeviceLab</a>
+					<a href="/products/robustest" class="px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-lg pl-8">RobusTest</a>
+					<a href="/about" class="px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-lg">About</a>
+					<a href="/contact" class="px-4 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-lg">Contact</a>
+					<a href="/contact" class="btn-primary mt-2 text-center">Get Started</a>
+				</div>
+			</div>
+		</nav>
+	</header>
+	<!-- Spacer for fixed header -->
+	<div class="h-16"></div>
+}

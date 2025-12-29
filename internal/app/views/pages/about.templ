@@ -1,0 +1,149 @@
+package pages
+
+import "izingasoftware-web/internal/app/views/layouts"
+
+templ About() {
+	@layouts.Base(layouts.PageMeta{
+		Title:       "About Us",
+		Description: "Learn about Izinga Software - the company behind DeviceLab and RobusTest. We're building the future of mobile app testing.",
+		Keywords:    "Izinga Software, about us, mobile testing company, DeviceLab, RobusTest",
+		PageType:    "about",
+		Canonical:   "https://izingasoftware.com/about",
+	}) {
+		<!-- Hero Section -->
+		<section class="section-dark">
+			<div class="container-custom text-center">
+				<h1 class="text-4xl md:text-5xl font-bold mb-6">
+					Building the Future of
+					<span class="gradient-text"> Mobile Testing</span>
+				</h1>
+				<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+					We believe mobile testing should be fast, reliable, and completely under your control.
+					That's why we built DeviceLab and RobusTest.
+				</p>
+			</div>
+		</section>
+		<!-- Story Section -->
+		<section class="section">
+			<div class="container-custom">
+				<div class="max-w-4xl mx-auto">
+					<h2 class="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
+					<div class="prose prose-lg text-gray-600">
+						<p class="mb-6">
+							Izinga Software was founded with a simple mission: to give development teams
+							complete control over their mobile testing infrastructure. We saw teams struggling
+							with expensive cloud-based device farms, unpredictable per-minute billing, and
+							concerns about data privacy.
+						</p>
+						<p class="mb-6">
+							We started with RobusTest, an enterprise-grade on-premise device lab solution
+							that gives organizations full ownership of their testing infrastructure.
+							Companies in regulated industries, those with strict security requirements,
+							and teams tired of massive cloud bills found their solution with RobusTest.
+						</p>
+						<p class="mb-6">
+							But we knew not everyone needs a full enterprise deployment. Many teams have
+							devices sitting on desks around the world - in home offices, in different
+							countries, in QA labs. They needed a way to connect these devices into a
+							unified testing lab without complex infrastructure.
+						</p>
+						<p>
+							That's why we created DeviceLab - a distributed device lab solution that
+							lets you turn any device into part of your testing infrastructure with a
+							single command. Peer-to-peer architecture means your data stays secure,
+							and pay-per-device pricing means you only pay for what you use.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Values Section -->
+		<section class="section-light">
+			<div class="container-custom">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What We Believe</h2>
+				</div>
+				<div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+					<div class="text-center">
+						<div class="icon-badge mx-auto mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+							</svg>
+						</div>
+						<h3 class="text-xl font-bold text-gray-900 mb-3">Your Data, Your Control</h3>
+						<p class="text-gray-600">
+							Your test data, your apps, your infrastructure. We build tools that put
+							you in complete control, whether on-premise or distributed.
+						</p>
+					</div>
+					<div class="text-center">
+						<div class="icon-badge mx-auto mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+							</svg>
+						</div>
+						<h3 class="text-xl font-bold text-gray-900 mb-3">Security First</h3>
+						<p class="text-gray-600">
+							From end-to-end encryption in DeviceLab to air-gapped deployments in
+							RobusTest, security is built into everything we do.
+						</p>
+					</div>
+					<div class="text-center">
+						<div class="icon-badge mx-auto mb-6">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+							</svg>
+						</div>
+						<h3 class="text-xl font-bold text-gray-900 mb-3">Developer Experience</h3>
+						<p class="text-gray-600">
+							We're developers building for developers. Our tools are designed to
+							integrate seamlessly with your existing workflows.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Products Overview -->
+		<section class="section">
+			<div class="container-custom">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Products</h2>
+					<p class="text-xl text-gray-600">Two solutions for different needs</p>
+				</div>
+				<div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+					<div class="card">
+						<h3 class="text-2xl font-bold text-gray-900 mb-4">DeviceLab</h3>
+						<p class="text-gray-600 mb-6">
+							A distributed device lab that lets you turn your existing devices into a
+							globally accessible test lab. Perfect for distributed teams, startups,
+							and organizations that want flexibility without infrastructure overhead.
+						</p>
+						<a href="/products/devicelab" class="btn-primary">Learn More</a>
+					</div>
+					<div class="card">
+						<h3 class="text-2xl font-bold text-gray-900 mb-4">RobusTest</h3>
+						<p class="text-gray-600 mb-6">
+							An enterprise-grade, 100% on-premise mobile device lab. Hardware included,
+							unlimited users, no per-minute billing. Ideal for enterprises with strict
+							security requirements and high testing volumes.
+						</p>
+						<a href="/products/robustest" class="btn-primary">Learn More</a>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- CTA Section -->
+		<section class="section bg-primary-600 text-white">
+			<div class="container-custom text-center">
+				<h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Talk</h2>
+				<p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+					Have questions about our products? Want to learn more about Izinga Software?
+					We'd love to hear from you.
+				</p>
+				<a href="/contact" class="btn bg-white text-primary-600 hover:bg-gray-100 focus:ring-white text-lg">
+					Get in Touch
+				</a>
+			</div>
+		</section>
+	}
+}

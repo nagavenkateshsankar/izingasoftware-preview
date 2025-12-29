@@ -1,0 +1,35 @@
+package components
+
+templ OrganizationSchema() {
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		"name": "Izinga Software",
+		"url": "https://izingasoftware.com",
+		"logo": "https://izingasoftware.com/assets/images/logo.png",
+		"description": "Izinga Software builds innovative mobile app testing solutions including DeviceLab and RobusTest.",
+		"sameAs": [
+			"https://www.linkedin.com/company/izingasoftware",
+			"https://twitter.com/izingasoftware"
+		],
+		"contactPoint": {
+			"@type": "ContactPoint",
+			"contactType": "sales",
+			"email": "hello@izingasoftware.com"
+		},
+		"foundingDate": "2015"
+	}
+	</script>
+}
+
+templ WebsiteSchema() {
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "WebSite",
+		"name": "Izinga Software",
+		"url": "https://izingasoftware.com"
+	}
+	</script>
+}

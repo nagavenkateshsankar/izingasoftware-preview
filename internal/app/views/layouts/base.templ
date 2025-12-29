@@ -1,0 +1,80 @@
+package layouts
+
+import "izingasoftware-web/internal/app/views/components"
+
+type PageMeta struct {
+	Title       string
+	Description string
+	Keywords    string
+	OGImage     string
+	Canonical   string
+	PageType    string
+}
+
+templ Base(meta PageMeta) {
+	<!DOCTYPE html>
+	<html lang="en">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+			<title>{ meta.Title } | Izinga Software</title>
+			<meta name="description" content={ meta.Description }/>
+			if meta.Keywords != "" {
+				<meta name="keywords" content={ meta.Keywords }/>
+			}
+			<!-- Open Graph -->
+			<meta property="og:title" content={ meta.Title + " | Izinga Software" }/>
+			<meta property="og:description" content={ meta.Description }/>
+			<meta property="og:type" content={ getOGType(meta.PageType) }/>
+			<meta property="og:url" content={ meta.Canonical }/>
+			if meta.OGImage != "" {
+				<meta property="og:image" content={ meta.OGImage }/>
+			}
+			<meta property="og:site_name" content="Izinga Software"/>
+			<!-- Twitter Card -->
+			<meta name="twitter:card" content="summary_large_image"/>
+			<meta name="twitter:title" content={ meta.Title + " | Izinga Software" }/>
+			<meta name="twitter:description" content={ meta.Description }/>
+			if meta.OGImage != "" {
+				<meta name="twitter:image" content={ meta.OGImage }/>
+			}
+			<!-- Canonical -->
+			if meta.Canonical != "" {
+				<link rel="canonical" href={ meta.Canonical }/>
+			}
+			<!-- Favicon -->
+			<link rel="icon" type="image/svg+xml" href="/assets/images/logo.svg"/>
+			<link rel="apple-touch-icon" href="/assets/images/logo.svg"/>
+			<!-- Theme Color -->
+			<meta name="theme-color" content="#06B6D4"/>
+			<!-- Fonts -->
+			<link rel="preconnect" href="https://fonts.googleapis.com"/>
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+			<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+			<!-- Styles -->
+			<link rel="stylesheet" href="/assets/css/app.css"/>
+			<!-- JSON-LD -->
+			@components.OrganizationSchema()
+			if meta.PageType == "home" {
+				@components.WebsiteSchema()
+			}
+		</head>
+		<body class="min-h-screen flex flex-col">
+			<!-- Skip to main content -->
+			<a href="#main-content" class="skip-link">Skip to main content</a>
+			@components.Header()
+			<main id="main-content" class="flex-grow">
+				{ children... }
+			</main>
+			@components.Footer()
+			<script src="/assets/js/app.js" defer></script>
+		</body>
+	</html>
+}
+
+func getOGType(pageType string) string {
+	if pageType == "product" {
+		return "product"
+	}
+	return "website"
+}

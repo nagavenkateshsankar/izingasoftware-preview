@@ -1,0 +1,321 @@
+package pages
+
+import "izingasoftware-web/internal/app/views/layouts"
+
+templ RobusTest() {
+	@layouts.Base(layouts.PageMeta{
+		Title:       "RobusTest - Enterprise On-Premise Device Lab",
+		Description: "100% on-premise mobile device lab for enterprises. Hardware included, unlimited users, no per-minute billing. Smart TV testing included.",
+		Keywords:    "RobusTest, enterprise device lab, on-premise testing, mobile testing, Smart TV testing, Roku testing",
+		PageType:    "product",
+		Canonical:   "https://izingasoftware.com/products/robustest",
+	}) {
+		<!-- Hero Section -->
+		<section class="section-dark relative overflow-hidden">
+			<div class="container-custom relative">
+				<div class="max-w-4xl mx-auto text-center">
+					<div class="inline-flex items-center px-4 py-2 bg-primary-500/20 rounded-full text-primary-300 text-sm font-medium mb-6">
+						Enterprise Solution
+					</div>
+					<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+						Enterprise Device Lab,
+						<span class="gradient-text"> On Your Terms</span>
+					</h1>
+					<p class="text-xl md:text-2xl text-gray-300 mb-8">
+						100% on-premise. Hardware included. Unlimited users.
+						No per-minute billing. Complete control over your testing infrastructure.
+					</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center">
+						<a href="/contact" class="btn-primary text-lg">
+							Request Demo
+						</a>
+						<a href="https://robustest.com" target="_blank" rel="noopener" class="btn-secondary text-lg">
+							Learn More
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Key Stats -->
+		<section class="section">
+			<div class="container-custom">
+				<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+					<div class="text-center">
+						<div class="text-4xl md:text-5xl font-bold text-primary-500 mb-2">100%</div>
+						<div class="text-gray-600">On-Premise</div>
+					</div>
+					<div class="text-center">
+						<div class="text-4xl md:text-5xl font-bold text-primary-500 mb-2">0</div>
+						<div class="text-gray-600">Per-Minute Fees</div>
+					</div>
+					<div class="text-center">
+						<div class="text-4xl md:text-5xl font-bold text-primary-500 mb-2">&infin;</div>
+						<div class="text-gray-600">Test Minutes</div>
+					</div>
+					<div class="text-center">
+						<div class="text-4xl md:text-5xl font-bold text-primary-500 mb-2">&infin;</div>
+						<div class="text-gray-600">Users</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Platform Support -->
+		<section class="section-light">
+			<div class="container-custom">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Test Any Platform</h2>
+					<p class="text-xl text-gray-600">From mobile phones to Smart TVs, RobusTest has you covered.</p>
+				</div>
+				<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+					<!-- Android -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+								<path d="M17.6 11.48l1.54-2.67a.3.3 0 00-.11-.41.3.3 0 00-.41.11l-1.56 2.7a9.58 9.58 0 00-4.06-.9 9.58 9.58 0 00-4.06.9L7.38 8.51a.3.3 0 00-.41-.11.3.3 0 00-.11.41l1.54 2.67C5.54 12.83 3.74 15.73 3.5 19h17c-.24-3.27-2.04-6.17-4.9-7.52z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Android</h3>
+						<p class="text-gray-600 text-sm">Phones & Tablets</p>
+					</div>
+					<!-- iOS -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24">
+								<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">iOS</h3>
+						<p class="text-gray-600 text-sm">iPhones & iPads</p>
+					</div>
+					<!-- Roku -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Roku</h3>
+						<p class="text-gray-600 text-sm">Streaming Devices</p>
+					</div>
+					<!-- Apple TV -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-gray-900 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+								<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Apple TV</h3>
+						<p class="text-gray-600 text-sm">tvOS Apps</p>
+					</div>
+				</div>
+				<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6 max-w-3xl mx-auto">
+					<!-- Fire TV -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Fire TV</h3>
+						<p class="text-gray-600 text-sm">Amazon Devices</p>
+					</div>
+					<!-- Android TV -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Android TV</h3>
+						<p class="text-gray-600 text-sm">Smart TVs</p>
+					</div>
+					<!-- Chromecast -->
+					<div class="card-hover text-center">
+						<div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Chromecast</h3>
+						<p class="text-gray-600 text-sm">Google TV</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Features -->
+		<section class="section">
+			<div class="container-custom">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Enterprise-Grade Features</h2>
+				</div>
+				<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<div class="card-hover">
+						<div class="icon-badge mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Live Device Streaming</h3>
+						<p class="text-gray-600">Interact with real devices through your browser. Manual testing made easy.</p>
+					</div>
+					<div class="card-hover">
+						<div class="icon-badge mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Test Automation</h3>
+						<p class="text-gray-600">Full support for Appium, Espresso, and XCUITest. Run thousands of tests in parallel.</p>
+					</div>
+					<div class="card-hover">
+						<div class="icon-badge mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Performance Monitoring</h3>
+						<p class="text-gray-600">Track CPU, memory, network, and battery usage in real-time during tests.</p>
+					</div>
+					<div class="card-hover">
+						<div class="icon-badge mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Team Collaboration</h3>
+						<p class="text-gray-600">Role-based access control. Unlimited users. Perfect for large teams.</p>
+					</div>
+					<div class="card-hover">
+						<div class="icon-badge mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">Air-Gapped Deployment</h3>
+						<p class="text-gray-600">Deploy in completely isolated networks. Perfect for regulated industries.</p>
+					</div>
+					<div class="card-hover">
+						<div class="icon-badge mb-4">
+							<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+							</svg>
+						</div>
+						<h3 class="text-lg font-bold text-gray-900 mb-2">CI/CD Integration</h3>
+						<p class="text-gray-600">Jenkins, GitHub Actions, GitLab CI, Azure DevOps, and more.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Cost Comparison -->
+		<section class="section-light">
+			<div class="container-custom">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Save Big on Testing Costs</h2>
+					<p class="text-xl text-gray-600">See how RobusTest compares to cloud-based solutions.</p>
+				</div>
+				<div class="max-w-4xl mx-auto">
+					<div class="card">
+						<div class="overflow-x-auto">
+							<table class="w-full">
+								<thead>
+									<tr class="border-b-2 border-gray-200">
+										<th class="py-4 px-4 text-left text-gray-600 font-medium">Scenario</th>
+										<th class="py-4 px-4 text-center text-gray-600 font-medium">Cloud Provider</th>
+										<th class="py-4 px-4 text-center text-primary-600 font-bold">RobusTest</th>
+									</tr>
+								</thead>
+								<tbody class="divide-y divide-gray-100">
+									<tr>
+										<td class="py-4 px-4 text-gray-700">50 devices, 8 hours/day usage</td>
+										<td class="py-4 px-4 text-center text-gray-600">$300,000+/year</td>
+										<td class="py-4 px-4 text-center text-primary-600 font-semibold">Fixed enterprise fee</td>
+									</tr>
+									<tr>
+										<td class="py-4 px-4 text-gray-700">Per-minute billing</td>
+										<td class="py-4 px-4 text-center text-gray-600">$0.10-0.50/min</td>
+										<td class="py-4 px-4 text-center text-primary-600 font-semibold">$0 - Unlimited</td>
+									</tr>
+									<tr>
+										<td class="py-4 px-4 text-gray-700">Additional users</td>
+										<td class="py-4 px-4 text-center text-gray-600">Extra per seat</td>
+										<td class="py-4 px-4 text-center text-primary-600 font-semibold">Unlimited included</td>
+									</tr>
+									<tr>
+										<td class="py-4 px-4 text-gray-700">Smart TV testing</td>
+										<td class="py-4 px-4 text-center text-gray-600">Not available</td>
+										<td class="py-4 px-4 text-center text-primary-600 font-semibold">Included</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- What's Included -->
+		<section class="section">
+			<div class="container-custom">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Everything You Need, Included</h2>
+				</div>
+				<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+					<div class="text-center p-6">
+						<div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+							</svg>
+						</div>
+						<h3 class="font-bold text-gray-900 mb-2">Hardware</h3>
+						<p class="text-gray-600 text-sm">Device racks and infrastructure included</p>
+					</div>
+					<div class="text-center p-6">
+						<div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+							</svg>
+						</div>
+						<h3 class="font-bold text-gray-900 mb-2">Installation</h3>
+						<p class="text-gray-600 text-sm">On-site setup and configuration</p>
+					</div>
+					<div class="text-center p-6">
+						<div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+							</svg>
+						</div>
+						<h3 class="font-bold text-gray-900 mb-2">Training</h3>
+						<p class="text-gray-600 text-sm">Team training and onboarding</p>
+					</div>
+					<div class="text-center p-6">
+						<div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+							<svg class="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+							</svg>
+						</div>
+						<h3 class="font-bold text-gray-900 mb-2">Support</h3>
+						<p class="text-gray-600 text-sm">Enterprise support included</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- CTA -->
+		<section class="section bg-primary-600 text-white">
+			<div class="container-custom text-center">
+				<h2 class="text-3xl md:text-4xl font-bold mb-4">Ready for Enterprise-Grade Testing?</h2>
+				<p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+					Let's discuss how RobusTest can transform your mobile testing infrastructure.
+				</p>
+				<div class="flex flex-col sm:flex-row gap-4 justify-center">
+					<a href="/contact" class="btn bg-white text-primary-600 hover:bg-gray-100 focus:ring-white text-lg">
+						Request Demo
+					</a>
+					<a href="https://robustest.com" target="_blank" rel="noopener" class="btn border-2 border-white text-white hover:bg-white/10 text-lg">
+						Visit RobusTest.com
+					</a>
+				</div>
+			</div>
+		</section>
+	}
+}

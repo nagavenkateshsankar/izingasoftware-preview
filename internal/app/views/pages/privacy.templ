@@ -1,0 +1,92 @@
+package pages
+
+import "izingasoftware-web/internal/app/views/layouts"
+
+templ Privacy() {
+	@layouts.Base(layouts.PageMeta{
+		Title:       "Privacy Policy",
+		Description: "Izinga Software Privacy Policy - Learn how we collect, use, and protect your personal information.",
+		PageType:    "legal",
+		Canonical:   "https://izingasoftware.com/privacy",
+	}) {
+		<section class="section">
+			<div class="container-custom">
+				<div class="max-w-4xl mx-auto">
+					<h1 class="text-4xl font-bold text-gray-900 mb-8">Privacy Policy</h1>
+					<div class="prose prose-lg max-w-none text-gray-600">
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Introduction</h2>
+						<p class="mb-4">
+							Izinga Software is committed to protecting your privacy.
+							This Privacy Policy explains how we collect, use, disclose, and safeguard your
+							information when you visit our website or use our products (DeviceLab and RobusTest).
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Information We Collect</h2>
+						<h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Personal Information</h3>
+						<p class="mb-4">
+							We may collect personal information that you voluntarily provide when you:
+						</p>
+						<ul class="list-disc pl-6 mb-4 space-y-2">
+							<li>Fill out contact forms</li>
+							<li>Request a demo</li>
+							<li>Subscribe to our newsletter</li>
+							<li>Create an account for our products</li>
+							<li>Communicate with us via email</li>
+						</ul>
+						<p class="mb-4">
+							This information may include your name, email address, company name, phone number,
+							and any other information you choose to provide.
+						</p>
+						<h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">Automatically Collected Information</h3>
+						<p class="mb-4">
+							When you visit our website, we may automatically collect certain information,
+							including your IP address, browser type, operating system, referring URLs,
+							and pages visited.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">3. How We Use Your Information</h2>
+						<p class="mb-4">We use the information we collect to:</p>
+						<ul class="list-disc pl-6 mb-4 space-y-2">
+							<li>Respond to your inquiries and requests</li>
+							<li>Provide and improve our products and services</li>
+							<li>Send you marketing communications (with your consent)</li>
+							<li>Analyze website usage and improve user experience</li>
+							<li>Comply with legal obligations</li>
+						</ul>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">4. Data Security</h2>
+						<p class="mb-4">
+							We implement appropriate technical and organizational measures to protect your
+							personal information against unauthorized access, alteration, disclosure, or
+							destruction. However, no method of transmission over the Internet is 100% secure.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">5. Third-Party Services</h2>
+						<p class="mb-4">
+							We may use third-party services for analytics, email delivery, and other
+							business purposes. These services have their own privacy policies governing
+							their use of your information.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">6. Your Rights</h2>
+						<p class="mb-4">
+							Depending on your location, you may have certain rights regarding your personal
+							information, including the right to access, correct, delete, or port your data.
+							To exercise these rights, please contact us using the information below.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">7. Cookies</h2>
+						<p class="mb-4">
+							Our website may use cookies and similar technologies to enhance your experience.
+							You can control cookies through your browser settings.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">8. Changes to This Policy</h2>
+						<p class="mb-4">
+							We may update this Privacy Policy from time to time. We will notify you of any
+							material changes by posting the new policy on this page.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">9. Contact Us</h2>
+						<p class="mb-4">
+							If you have questions about this Privacy Policy, please contact us at
+							<a href="mailto:hello@izingasoftware.com" class="text-primary-600 hover:text-primary-700">hello@izingasoftware.com</a>.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+	}
+}

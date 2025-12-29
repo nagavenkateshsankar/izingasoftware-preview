@@ -1,0 +1,54 @@
+package pages
+
+import "izingasoftware-web/internal/app/views/layouts"
+
+templ Terms() {
+	@layouts.Base(layouts.PageMeta{
+		Title:       "Terms of Service",
+		Description: "Izinga Software Terms of Service",
+		PageType:    "legal",
+		Canonical:   "https://izingasoftware.com/terms",
+	}) {
+		<section class="section">
+			<div class="container-custom">
+				<div class="max-w-4xl mx-auto">
+					<h1 class="text-4xl font-bold text-gray-900 mb-8">Terms of Service</h1>
+					<div class="prose prose-lg max-w-none text-gray-600">
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Acceptance of Terms</h2>
+						<p class="mb-4">
+							By accessing or using the Izinga Software website and products, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Description of Services</h2>
+						<p class="mb-4">
+							Izinga Software provides mobile app testing solutions through DeviceLab and RobusTest.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">3. User Accounts</h2>
+						<p class="mb-4">
+							Some features require you to create an account. You are responsible for maintaining the confidentiality of your account and for all activities that occur under your account.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">4. Acceptable Use</h2>
+						<p class="mb-4">
+							You agree not to use our services to violate any laws, infringe upon rights of others, transmit malware, attempt unauthorized access, or interfere with our services.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">5. Intellectual Property</h2>
+						<p class="mb-4">
+							All content, features, and functionality of our website and products are owned by Izinga Software and are protected by intellectual property laws.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">6. Disclaimer of Warranties</h2>
+						<p class="mb-4">
+							Our services are provided without warranties of any kind. We do not warrant that our services will be uninterrupted or error-free.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">7. Limitation of Liability</h2>
+						<p class="mb-4">
+							Izinga Software shall not be liable for any indirect, incidental, or consequential damages arising from your use of our services.
+						</p>
+						<h2 class="text-2xl font-bold text-gray-900 mt-8 mb-4">8. Contact Us</h2>
+						<p class="mb-4">
+							For questions about these Terms, contact us at hello@izingasoftware.com.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+	}
+}
