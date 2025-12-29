@@ -32,8 +32,7 @@ go.work
 .DS_Store
 Thumbs.db
 
-# Environment
-.env
+# Environment (local overrides)
 .env.local
 
 # Temp files
